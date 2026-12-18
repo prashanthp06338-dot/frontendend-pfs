@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--
+     css - cascading style sheet 
+            flowing - a document that contains styles
+        css is styling language that is used to describe the presentation of the webpage
+        it deals with colors,backgrounds,fonts,transitions,animations and responsiveness
+        
+        how to insert css
+        1) inline css
+           styles are emebed within the tag using style attribute
+           <h1 style='color:red;background:blue;'>heading 1</h1>
+        
+        2) internal css
+          styles are embeded in the document head section using style tag
+          
+          selector
+          it is used to target the html elements for applying styles
+        
+            selector{
+            propertyname:value;
+            propertyname:value;
+            declration
+            }
+            
+        <style>
+            h2{
+            color:blue;
+            }
+          </style>
+        
+        3) external css
+        styles are embeded in another file which has a .css extension
+        can be linked using link tag
+        demo.css
+        h3{
+        color:orange;
+        }
+        
+        <link rel='stylesheet' href='demo.css'>
+
+
+    specificity
+    1) inline css having high priorities
+    2)it depends -internal&external
+
+    types of selectors
+    1)simple selectors
+    a)tag name selector or element name selector
+    used to target the html based on a tagname
+    h1{
+    color:red;
+    }
+    b) class selectorr
+    it is denoted by .
+    it is used to apply styles for multiple tags
+    we can define multiple class name within the same tag
+
+    c) id selector
+    it is denoted by #
+    it is used apply styles uniquely
+
+    2) combinators
+    3) pseudo class
+    4) pseudo eleement
+
+    specificity
+   - id
+   - class
+   - tagname
+
+   boxmodel
+   it definesd the presentation of a element
+   it consists four things
+   1) content
+      width:200px or 50%
+      heught:300pxl
+      2) padding
+      padding:10pxl
+      padding:5px 10px 15px 20px
+      padding:5px  10px   20px
+      |  |    top  l/r    bottom
+      padding: 10px 20px;
+      |  |     t/b   l/r
+
+      3) border- it is the line around the element
+            border: 2px solid red;
+                  widht style color;
+            style
+            solid
+            dotted
+            dashed
+            double
+            ridge
+            groove
+
+        4) margin
+      
+    -->
+
+    <h2>heading 2</h2>
+    <link rel='stylesheet' href='demo.css'>
+    <style>
+        h2 {
+            color: blue;
+        }
+
+        .fe {
+            background: lightsalmon;
+            color: blue;
+        }
+
+        .be {
+            background: lightseagreen;
+            color: bisque;
+        }
+
+        .programs {
+            color: brown;
+        }
+
+        #el1 {
+            color: chartreuse;
+        }
+
+        #el2 {
+            color: cornflowerblue;
+        }
+
+        div {
+            color: red;
+        }
+
+        .box {
+            background: lightseagreen;
+            width: 200px;
+            height: 150px;
+            padding: 20px;
+            padding: 10px 20px 30px 40px;
+            padding: 10px 20px 40px;
+            padding: 10 40px;
+            border: 5px solid red;
+            border: 5px dotted red;
+            border: 5px dashed red;
+            border: 5px double red;
+            border: 5px ridge red;
+            border: 5px groove red;
+            border-radius: 50%;
+            border-radius: 20px;
+            margin: 20px;
+            margin: 10px 20px 30px 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">box1</div>
+    <div class="box">box2</div>
+    <div>skills</div>
+
+    <h1 style='color:red; background:blue;'>heading1</h1>
+    <h3>heading3</h3>
+
+
+    <h1 id="el1">frontend tech</h1>
+    <p class="fe">html</p>
+    <div class="fe">css</div>
+    <p class="fe programs">js</p>
+
+    <h1 id="el2">backend tech</h1>
+    <div class="be programs">python</div>
+    <div class="be">fastapi</div>
+    <div class="be">django</div>
+
+
+
+</body>
+
+</html>

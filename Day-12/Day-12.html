@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            background-color: white;
+
+
+        }
+
+        .s1 {
+            padding: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 20px;
+
+        }
+
+        .s1 img {
+            width: 100%;
+            height: 300px;
+        }
+
+        .s2 {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .s2 button {
+            background: transparent;
+            padding: 10px;
+            border: none;
+        }
+
+        .s2 button:hover {
+            background: black;
+            color: white;
+        }
+
+        footer {
+            padding: 30px;
+            display: grid;
+            gap: 20px;
+            grid-template-columns: 1fr 1fr 1fr;
+
+        }
+
+        footer button {
+            background: black;
+            color: white;
+        }
+
+        .footerparent img {
+            width: 100%;
+            height: 100%;
+        }
+
+        .footerparent {
+            padding: 20px;
+            display: grid;
+            gap: 20px;
+            grid-template-columns: 1fr 4fr;
+        }
+        @media screen and  (width<900px) {
+            .s1{
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+            .s2 img{
+                width: 200px;
+            }
+
+            
+        }
+        @media screen and (width<600px) {
+            .s1,footer{
+                grid-template-columns: 1fr 1fr;
+            }
+            .s2 img{
+                width: 200px;
+            }           
+        }
+        @media screen and (width<400px) {
+            .s1,footer{
+                grid-template-columns: 1fr;
+            }
+            html{
+                font-size: 10px;
+            }
+            
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>icon</h1>
+        <h1>my food</h1>
+        <h1>mail</h1>
+    </header>
+    <section class="s1">
+        <div class="card">
+            <div><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJGTAUuO5-_PTjYvKSL36uFXyodLwz2m8qNsOl2lsi1w&s=10"
+                    alt=""></div>
+            <h2>food</h2>
+            <p>Food is any substance that is consumed by an organism for nutritional support</p>
+        </div>
+        <div class="card">
+            <div><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgHjXvwsxlBJ8k5Ystwd8lfU1PWweFQSuchom_DnO9eA&s=10"
+                    alt=""></div>
+            <h2>food</h2>
+            <p>Food is any substance that is consumed by an organism for nutritional support</p>
+        </div>
+        <div class="card">
+            <div><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUivoR91tVNdbw1CYq_NuiG4WUhhY1LPnaDf4WRGLlSw&s=10"
+                    alt=""></div>
+            <h2>food</h2>
+            <p>Food is any substance that is consumed by an organism for nutritional support</p>
+        </div>
+        <div class="card">
+            <div><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtwOldCdaj7iMV-SVIDmB9op3b_s3pnkfoS-4Q04AyFw&s=10"
+                    alt=""></div>
+            <h2>food</h2>
+            <p>Food is any substance that is consumed by an organism for nutritional support</p>
+        </div>
+        <div class="card">
+            <div><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrTBs8NQ7YlimPJdb8evKK71FdnSfTGaGZ_gj31Anhow&s=10"
+                    alt=""></div>
+            <h2>food</h2>
+            <p>Food is any substance that is consumed by an organism for nutritional support</p>
+        </div>
+        <div class="card">
+            <div><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBiTxaU-q-J-xMDJcd-BKs4dYjTH5IxF9tBYnsYmXj3A&s=10"
+                    alt=""></div>
+            <h2>food</h2>
+            <p>Food is any substance that is consumed by an organism for nutritional support</p>
+        </div>
+        <div class="card">
+            <div><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjGoYpwoIJsLtHWc72AtD0yv5ZHllbSZfzLuL-z-PJNw&s=10"
+                    alt=""></div>
+            <h2>food</h2>
+            <p>Food is any substance that is consumed by an organism for nutritional support</p>
+        </div>
+        <div class="card">
+            <div><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlrB8UdtGf4JCQr2EYNc7GEg5kUVSdR7xnkfpynIjvKA&s=10"
+                    alt=""></div>
+            <h2>food</h2>
+            <p>Food is any substance that is consumed by an organism for nutritional support</p>
+        </div>
+    </section>
+
+    <section class="s2">
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>4</button>
+
+        <p>about me im cook</p>
+        <img src="https://www.w3schools.com/w3images/chef.jpg" alt="">
+        <h1>who I am ?? </h1>
+        <p>with passion for real</p>
+        <p>A chef is a trained culinary professional who prepares food, designs menus, and manages kitchen operations in
+            restaurants, hotels, catering services, or private households</p>
+
+    </section>
+    <footer>
+        <div>
+            <h1>FOOTER</h1>
+
+            <p>for classical French cuisine and a massive global restaurant</p>
+        </div>
+        <div>
+            <h1>BLOG POSTS</h1>
+            <div class="footerparent">
+                <div><img src="https://www.w3schools.com/w3images/workshop.jpg" alt=""></div>
+                <div>
+                    <P>classical French cuisine</P>
+                    <p>mattis music</p>
+                </div>
+
+            </div>
+            <div class="footerparent">
+                <div><img src="https://www.w3schools.com/w3images/gondol.jpg" alt=""></div>
+                <div>
+                    <P>classical French cuisine</P>
+                    <p>mattis music</p>
+                </div>
+            </div>
+        </div>
+        <div>
+            <h1>POPULAR TAGS</h1>
+            <button>travel</button>
+            <button>life</button>
+            <button>meals</button>
+            <button>audio</button>
+        </div>
+    </footer>
+
+</body>
+
+</html>

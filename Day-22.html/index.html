@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /*
+        
+
+        */
+
+        let str = 'hello world'
+        str[0] = 'z'//string is immutable
+        console.log(str)//hello world
+        console.log(str[0])//h
+        console.log(str[-1])//undefined
+        console.log(str.length)
+        console.log(str.charAt(4))
+        console.log(str.charAt(4))//o
+        console.log(str.at(-1))//d
+        console.log(str.at(-3))//r
+        console.log(str.charCodeAt(1))//101
+        console.log(String.fromCharCode(65))//A
+        console.log(str.toUpperCase())//HELLO WORLD
+        console.log(str.toLowerCase())//hello world
+
+        console.log(str.slice(4, 8))//o wo
+        console.log(str.slice(8))//rld
+        console.log(str.slice(-6))// world
+
+        let str2 = '          javascript is amazing           '
+        console.log(str2.trim())//javascript is amazing
+
+        console.log(str2.trim().split(''))//['j', 'a', 'v', 'a', 's', 'c', 'r', 'i', 'p', 't', ' ', 'i', 's', ' ', 'a', 'm', 'a', 'z', 'i', 'n', 'g']
+        console.log(str2.trim().split(' '))// ['javascript', 'is', 'amazing']
+        console.log(str2.trim().split('a'))// ['j', 'v', 'script is ', 'm', 'zing']
+
+
+        console.log(str2.trim().split('').reverse().join(''))//reverse a string
+        console.log(str2.trim().split('').reverse())//['g', 'n', 'i', 'z', 'a', 'm', 'a', ' ', 's', 'i', ' ', 't', 'p', 'i', 'r', 'c', 's', 'a', 'v', 'a', 'j']
+
+        let name = 'prashanth'
+        let city = 'vizag'
+
+        console.log(name.concat(" ", city))
+
+        console.log(name.repeat(5))
+        console.log(str2.replace('javascript', 'react'))
+
+
+        console.log(name.indexOf('p'))//0
+        console.log(name.indexOf('a'))//2
+
+        console.log(str2.includes('javascript'))
+
+
+        function ispalindrome(str) {
+            let str2 = str.split('').reverse().join('')
+            console.log(str == str2)
+        }
+        ispalindrome('mom')
+        ispalindrome('daddy')
+
+        let c = 0
+        for (let i of str2.trim()) {
+
+            if ('aeiou'.includes(i)) {
+                c++
+            }
+        }
+        console.log('vowels count', c)
+
+
+
+    </script>
+</body>
+
+</html>

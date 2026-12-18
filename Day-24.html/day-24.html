@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // define arr
+        let arr = ['html', 'css', 'js']
+        // access whole array
+        console.log(arr)
+        // console an item
+        console.log(arr[0])
+        console.log(arr[1])
+        console.log(arr[-1])
+
+        arr[0] = 'html5'
+        arr[3] = 'react'
+        arr[4] = 'python'
+
+        console.log(arr)
+        console.log(arr.length)
+        console.log(arr.at(0))
+        console.log(arr.at(-1))
+
+        // delete
+        arr.splice(1, -1)
+        // modify
+        arr.splice(0, 3, 'python', 'java', 'mongodbb')
+        // add
+        arr.splice(3, 0, 'html', 'css', 'js')
+
+
+        arr.push('bootstrap')
+        arr.push('tailwind css')
+        arr.pop()
+        arr.unshift('web fundamentals')
+        arr.unshift('basiccs')
+        arr.shift()
+        console.log(arr)
+
+        console.log(arr.reverse())
+        console.log(arr.join(' '))
+        console.log(arr.join('-'))
+        console.log(arr.join('  tech  '))
+
+        console.log(arr.concat(['mysql'], ['flask']))
+
+
+        console.log(arr)
+        console.log(arr.slice(0, 5))
+
+        // search methods
+
+        console.log(arr.indexOf('js'))
+        console.log(arr.includes('bootstrap'))
+        console.log(arr.includes('Bootstrap'))
+
+        // let arr2=[['html','css'['js',['react',['mysql']]],]]
+        // console.log(arr2.flat(4))
+
+        let obj = {
+            name: 'john'
+        }
+
+        // access
+        console.log(obj)
+
+        // each value-dot knotation or square knotation
+        console.log(obj.name)
+        console.log(obj['name'])
+
+        // add
+        obj.age = '25'
+        obj['city'] = 'vizag'
+
+        // delete
+        delete obj['age']
+
+        // add all the key of object in an array 
+        console.log(Object.keys(obj))
+        // add all the values of object in an array 
+        console.log(Object.values(obj))
+        // it will add each key value pairs into an array 
+        console.log(Object.entries(obj))
+
+        console.log(obj)
+
+        let obj2 = {
+            name: 'jessy'
+        }
+
+        // it will allow only modifications
+        // Object.seal(obj2)
+
+        // it wont allow add,delete,and modifications
+        Object.freeze(obj2)
+        obj2.name = 'jesssyyyyy'
+        obj2.age = 25
+        obj2.age = 26
+        delete obj2.name
+        console.log(obj2)
+
+
+    </script>
+</body>
+
+</html>
