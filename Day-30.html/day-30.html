@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let apilink = 'https://fakestoreapi.com/products'
+
+        fetch(apilink)
+            .then((res) => res.json())
+            .then((res) => console.log(finalres))
+            .catch((err) => console.log(err))
+
+
+
+        async function getapidata() {
+            try {
+                let res = await fetch(apilink)
+                let finalres = await res.json()
+                console.log(finalres)
+            } catch (err) {
+                console.log(err)
+            }
+        }
+        getapidata()
+    </script>
+</body>
+
+</html>
