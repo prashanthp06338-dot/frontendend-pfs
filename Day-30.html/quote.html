@@ -6,38 +6,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        .parent{
+        .parent {
             height: 100vh;
             text-align: center;
             padding: 200px 10px;
         }
-        #container{
-            background: rgba(8, 148, 242, 0.952);
-            color: white;
+
+        #container {
+            background: lightcyan;
+            color: blue;
             padding: 20px;
+        }
+
+        #Author {
+            background: lightblue;
+            color: black;
+            padding: 20px;
+            text-align: left;
+
         }
     </style>
 </head>
 
 <body>
-    <div class="parent">
-        <h1  id="container"></h1>
-        <button onclick="getapidata()">generate random quote</button>
-    </div>
-  
     <script>
-
         async function getapidata() {
             let random = Math.round(Math.random() * 100)
             let url = `https://dummyjson.com/quotes/${random}`
             let res = await fetch(url)
             let finalres = await res.json()
             console.log(finalres.quote)
-            let container=document.getElementById('container')
-            container.innerHTML=finalres.quote
+            let container = document.getElementById('container')
+            container.innerHTML = finalres.quote
+            let Author = document.getElementById('Author')
+            Author.innerHTML = finalres.author
         }
         getapidata()
     </script>
+
+
+    <div class="parent">
+        <h1 id="container">Today's Quote:-</h1>
+        <h2 id="Author">-Auther:</h2>
+        <button onclick="getapidata()">Generate...</button>
+
+    </div>
 </body>
 
 </html>
