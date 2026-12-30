@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Marble Selection</title>
+    <style>
+        .parent {
+            min-height: 100vh;
+            text-align: center;
+            padding: 50px 10px;
+        }
+
+        #container {
+            background: lightcyan;
+            color: blue;
+            padding: 20px;
+        }
+
+        #Author {
+            background: lightblue;
+            color: black;
+            padding: 20px;
+        }
+
+        #marble {
+            width: 350px;
+            max-width: 90%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 12px 25px;
+            background: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <script>
+        async function getapidata() {
+            let url = "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=marble%20floor%20interior&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url&iiurlwidth=600&format=json&origin=*";
+            let res = await fetch(url);
+            let finalres = await res.json();
+            console.log(finalres);
+            let images = Object.values(finalres.query.pages);
+            let random = Math.floor(Math.random() * images.length);
+            let marble = images[random];
+            let container = document.getElementById('container');
+            container.innerHTML = marble.title;
+            let Author = document.getElementById('Author');
+            Author.innerHTML = "Selected Marble Design";
+            let image = document.getElementById('marble');
+            image.src = marble.imageinfo[0].thumburl;
+        }
+        getapidata();
+    </script>
+    <div class="parent">
+        <h1>Home Marble Selection</h1>
+        <h2 id="container">Today's Marble:</h2>
+        <img id="marble" src="" alt="Marble Design">
+        <h2 id="Author">Selected Marble Design</h2>
+        <button onclick="getapidata()">Generate Marble...</button>
+    </div>
+</body>
+
+</html>
